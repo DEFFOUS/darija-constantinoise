@@ -1,0 +1,10 @@
+{
+  "name": "darija-constantinoise",
+  "version": "1.0.0",
+  "description": "Parler, écrire et traduire en darija algérienne de Constantine (Qsentina), en Arabizi ou en écriture arabe.",
+  "author": { "name": "Chouaib Deffous", "url": "https://github.com/DEFFOUS" },
+  "homepage": "https://github.com/DEFFOUS/darija-constantinoise",
+  "repository": "https://github.com/DEFFOUS/darija-constantinoise",
+  "license": "MIT",
+  "keywords": ["darija", "algerie", "constantine", "arabizi", "dziri"]
+}
