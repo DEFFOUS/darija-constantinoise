@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Installe le skill darija-constantinoise pour Claude Code.
+# Yinstalli el skill darija-constantinoise f Claude Code.
 # Usage : curl -fsSL https://raw.githubusercontent.com/DEFFOUS/darija-constantinoise/main/install.sh | bash
-#   ou, pour un seul projet : ... | bash -s -- --project
+#   wella ghir l projet wa7ed : ... | bash -s -- --project
 set -euo pipefail
 
 REPO="https://github.com/DEFFOUS/darija-constantinoise.git"
@@ -9,7 +9,7 @@ NAME="darija-constantinoise"
 DEST="${HOME}/.claude/skills"
 [ "${1:-}" = "--project" ] && DEST="$(pwd)/.claude/skills"
 
-command -v git >/dev/null || { echo "git est requis."; exit 1; }
+command -v git >/dev/null || { echo "Lazem git."; exit 1; }
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -19,5 +19,5 @@ mkdir -p "$DEST"
 rm -rf "${DEST:?}/${NAME}"
 cp -R "$TMP/repo/skills/${NAME}" "$DEST/"
 
-echo "✅ Skill installé dans ${DEST}/${NAME}"
-echo "   Relance Claude Code, puis écris-lui en darija. Saha !"
+echo "✅ El skill tinstalla f ${DEST}/${NAME}"
+echo "   Relanciw Claude Code, w ahdrou m3ah bel darija. Saha !"

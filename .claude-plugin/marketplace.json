@@ -1,11 +1,14 @@
 {
   "name": "darija-constantinoise",
-  "owner": { "name": "Chouaib Deffous", "url": "https://github.com/DEFFOUS" },
+  "owner": {
+    "name": "Chouaib Deffous",
+    "url": "https://github.com/DEFFOUS"
+  },
   "plugins": [
     {
       "name": "darija-constantinoise",
       "source": "./",
-      "description": "Parler, écrire et traduire en darija algérienne de Constantine (Qsentina), en Arabizi ou en écriture arabe.",
+      "description": "Yahder, yekteb w ytarjem bel darija ta3 Qsentina, b l'Arabizi wella bel 7rouf el 3arbiya.",
       "version": "1.0.0"
     }
   ]

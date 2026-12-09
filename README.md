@@ -1,100 +1,100 @@
-# Darija constantinoise — skill pour Claude
+# Darija constantinoise — skill ta3 Claude
 
-Un skill qui fait parler Claude comme quelqu'un de **Qsentina** : la darija algérienne de l'Est, urbaine, mélangée au français comme on la parle vraiment. En **Arabizi** (`3`, `7`, `9`) ou en **écriture arabe**.
+Skill ykhalli Claude yahder kima wa7ed men **Qsentina** : darija ta3 ech-cherq, ta3 el mdina, mkhelta bel français kima nehadrou bessah. B **l'Arabizi** (`3`, `7`, `9`) wella bel **7rouf el 3arbiya**.
 
 ```
-Toi    : ma3likch khouya ? 3awenni nlanci el projet
+Ntouma : ma3likch khouya ? 3awenni nlanci el projet
 Claude : Labes, el hamdoulillah ! Rani nlanci la commande : npm run dev ⚙️
 ```
 
-## Ce qu'il fait
+## Wach ydir
 
-- Répond en darija constantinoise dès que tu lui écris en darija, ou quand tu le demandes (« bel dardja », « kima nehadrou f Qsentina »).
-- Évite les pièges : pas de marocain (`daba`, `ghadi`, `dyal`, `bzzaf`), pas d'algérois (`kirak`, `ya kho`, `drouk`), pas d'arabe classique.
-- Garde le français technique et le conjugue en darija : `nlanci`, `ninstalli`, `rahou ybuggi`, `el dossier`.
-- Respecte le tutoiement genré (`nta` / `nti`).
-- Peut commenter son travail en darija pendant qu'il code, sans toucher au code, aux commandes ni aux erreurs.
-- Traduit et corrige des textes (posts, pubs, messages, interfaces) en dziri.
+- Yjaweb bel darija ta3 Qsentina ki tektboulou bel darija, wella ki tetelbouh (« bel dardja », « kima nehadrou f Qsentina »).
+- Yeb3ed 3la les pièges : ma kayench el marocain (`daba`, `ghadi`, `dyal`, `bzzaf`), ma kayench l'algérois (`kirak`, `ya kho`, `drouk`), w ma kayench el fos7a.
+- Ykhalli el français ta3 el technique kima rahou, w yconjugih bel darija : `nlanci`, `ninstalli`, `rahou ybuggi`, `el dossier`.
+- Yferreq bin `nta` w `nti`.
+- Yeqder yahki wach rahou ydir bel darija ki ycodi, bla ma ymess el code, les commandes wella les erreurs.
+- Ytarjem w ysahhah les textes (posts, pubs, messages, interfaces) bel dziri.
 
-## Installation
+## L'installation
 
-### Claude Code — en plugin (recommandé)
+### Claude Code — en plugin (hada howa el khir)
 
-Dans Claude Code :
+F Claude Code :
 
 ```
 /plugin marketplace add DEFFOUS/darija-constantinoise
 /plugin install darija-constantinoise@darija-constantinoise
 ```
 
-Pour mettre à jour plus tard : `/plugin marketplace update darija-constantinoise`.
+Ila thebbou tmettiw à jour mba3d : `/plugin marketplace update darija-constantinoise`.
 
-### Claude Code — script d'installation
+### Claude Code — b el script
 
-Pour tous tes projets (`~/.claude/skills`) :
+L kamel les projets ta3kom (`~/.claude/skills`) :
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/DEFFOUS/darija-constantinoise/main/install.sh | bash
 ```
 
-Pour le projet courant seulement (`./.claude/skills`) :
+Ghir l el projet li rakom fih (`./.claude/skills`) :
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/DEFFOUS/darija-constantinoise/main/install.sh | bash -s -- --project
 ```
 
-### Claude Code — à la main
+### Claude Code — b yeddkom
 
 ```bash
 git clone https://github.com/DEFFOUS/darija-constantinoise.git
 cp -R darija-constantinoise/skills/darija-constantinoise ~/.claude/skills/
 ```
 
-### Claude.ai et application Claude
+### Claude.ai w l'application Claude
 
-1. Télécharge [`darija-constantinoise.skill`](https://github.com/DEFFOUS/darija-constantinoise/releases/latest/download/darija-constantinoise.skill) (aussi dans [`dist/`](dist/)).
-2. Dans Claude, va dans **Paramètres → Capacités → Skills** et importe le fichier.
+1. Téléchargiw [`darija-constantinoise.skill`](https://github.com/DEFFOUS/darija-constantinoise/raw/main/dist/darija-constantinoise.skill) (rahou f [`dist/`](dist/)).
+2. F Claude, rouhou l **Paramètres → Skills** w importiw el fichier.
 
-Les skills doivent être activés pour ton compte ou ton organisation.
+Lazem les skills ykounou activés f el compte wella f l'organisation ta3kom.
 
-## Structure
+## La structure
 
 ```
 .claude-plugin/
-  plugin.json             # manifeste du plugin Claude Code
-  marketplace.json        # pour /plugin marketplace add
+  plugin.json             # el manifeste ta3 el plugin Claude Code
+  marketplace.json        # ta3 /plugin marketplace add
 skills/darija-constantinoise/
-  SKILL.md                # instructions principales
+  SKILL.md                # les instructions el kbar
   references/
-    corrections.md        # corrections validées par un Constantinois (prioritaires)
-    grammaire.md          # pronoms, conjugaison, futur, négation…
-    vocabulaire.md        # quotidien, Qsentina, informatique
-    expressions.md        # saluer, remercier, encourager, réagir
+    corrections.md        # corrections validés men 3and wa7ed men Qsentina (homa louwlin)
+    grammaire.md          # les pronoms, la conjugaison, el futur, la négation…
+    vocabulaire.md        # el quotidien, Qsentina, l'informatique
+    expressions.md        # tsellem, tchkor, tchaje3, tréagi
 dist/
-  darija-constantinoise.skill   # archive prête à importer dans claude.ai
-install.sh                # installation pour Claude Code
+  darija-constantinoise.skill   # l'archive wajda bech timportiwha f claude.ai
+install.sh                # l'installation ta3 Claude Code
 ```
 
-## Contribuer
+## T3awnouna
 
-Tu es de Qsentina et une tournure sonne faux ? Ouvre une issue ou une pull request sur [`references/corrections.md`](skills/darija-constantinoise/references/corrections.md), au format :
+Ntouma men Qsentina w kayen kelma ma tsounich mlih ? Hellou issue wella pull request 3la [`references/corrections.md`](skills/darija-constantinoise/references/corrections.md), b had el format :
 
 ```
-- ❌ ce que Claude disait → ✅ ce qu'on dit à Qsentina (+ note si besoin)
+- ❌ wach kan yqoul Claude → ✅ wach nqoulou f Qsentina (+ note ila lazem)
 ```
 
-Les corrections passent avant le reste du skill. Les formes marquées **(à valider)** dans la grammaire et le vocabulaire attendent justement une confirmation.
+Les corrections yfoutou qbel kamel el skill. Les formes li fihom **(à valider)** f la grammaire w el vocabulaire rahom ysennaw confirmation.
 
-Après une modification du skill, régénère l'archive :
+Ki tbeddlou el skill, régénériw l'archive :
 
 ```bash
 cd skills && zip -r ../dist/darija-constantinoise.skill darija-constantinoise
 ```
 
-## Licence
+## La licence
 
-MIT — voir [LICENSE](LICENSE).
+MIT — chofou [LICENSE](LICENSE).
 
 ---
 
-Ya3tik essaha ! Kima jsour Qsentina : s3iba, bessah nfoutouha. 🌉
+Ya3tikom essaha ! Kima jsour Qsentina : s3iba, bessah nfoutouha. 🌉
